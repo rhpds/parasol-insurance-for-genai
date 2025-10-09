@@ -1,4 +1,4 @@
-FROM quay.io/modh/odh-generic-data-science-notebook:v3-20250320-3fa2d83
+FROM quay.io/modh/odh-generic-data-science-notebook:v3-20250827-3a59e5e
 
 
 ##########################
