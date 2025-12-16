@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "9f65e5e59ea78faa46647b4ef9a3396bcd90b084919da66563440976217ae642"
+            "sha256": "36fd9abd42f1e197dd053ae58949ecb41592b3e195b0e550f5b2f6a688e887f3"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -817,12 +817,12 @@
         },
         "filelock": {
             "hashes": [
-                "sha256:adbc88eabb99d2fec8c9c1b229b171f18afa655400173ddc653d5d01501fb9f2",
-                "sha256:c401f4f8377c4464e6db25fff06205fd89bdd83b65eb0488ed1b160f780e21de"
+                "sha256:15d9e9a67306188a44baa72f569d2bfd803076269365fdea0934385da4dc361a",
+                "sha256:b8360948b351b80f420878d8516519a2204b07aefcdcfd24912a5d33127f188c"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.9'",
-            "version": "==3.18.0"
+            "markers": "python_version >= '3.10'",
+            "version": "==3.20.1"
         },
         "flake8": {
             "hashes": [
