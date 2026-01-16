@@ -185,7 +185,7 @@ psycopg==3.2.6; python_version >= '3.8'
 ptyprocess==0.7.0; os_name != 'nt'
 pure-eval==0.2.3
 py-cpuinfo==9.0.0
-pyasn1==0.6.1; python_version >= '3.8'
+pyasn1==0.6.2; python_version >= '3.8'
 pyasn1-modules==0.4.1; python_version >= '3.8'
 pycodestyle==2.12.1; python_version >= '3.8'
 pycparser==2.22; python_version >= '3.8'
