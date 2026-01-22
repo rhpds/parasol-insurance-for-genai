@@ -54,7 +54,7 @@ nbdime = "==4.0.2"
 nbgitpuller = "==1.2.2"
 
 # Base packages
-wheel = "==0.45.1"
+wheel = "==0.46.2"
 setuptools = "==75.8.2"
 
 # Fixing packages as they are in the Pytorch 2024.1 image from RHOAI 2.13
