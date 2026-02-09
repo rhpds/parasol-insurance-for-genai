@@ -147,7 +147,7 @@ mypy-extensions==1.1.0; python_version >= '3.8'
 mysql-connector-python==9.2.0; python_version >= '3.9'
 narwhals==1.42.0; python_version >= '3.8'
 nbclient==0.10.2; python_full_version >= '3.9.0'
-nbconvert==7.16.6; python_version >= '3.8'
+nbconvert==7.17.0; python_version >= '3.8'
 nbdime==4.0.2; python_version >= '3.6'
 nbformat==5.10.4; python_version >= '3.8'
 nbgitpuller==1.2.2
