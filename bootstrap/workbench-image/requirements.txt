@@ -171,7 +171,7 @@ papermill==2.6.0; python_version >= '3.8'
 parso==0.8.4; python_version >= '3.6'
 pathspec==0.12.1; python_version >= '3.8'
 pexpect==4.9.0
-pillow==11.2.1; python_version >= '3.9'
+pillow==12.1.1; python_version >= '3.9'
 platformdirs==4.3.8; python_version >= '3.9'
 plotly==6.0.1; python_version >= '3.8'
 pluggy==1.6.0; python_version >= '3.9'
